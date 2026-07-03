@@ -1,0 +1,136 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#fff;
+    color:#333;
+}
+
+/* Hero Section */
+
+.hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:80px 100px;
+}
+
+.left{
+    width:45%;
+}
+
+.logo{
+    width:180px;
+    margin-bottom:20px;
+}
+
+.left h1{
+    font-size:45px;
+    margin-bottom:20px;
+}
+
+.left p{
+    font-size:18px;
+    color:#777;
+    margin-bottom:30px;
+}
+
+.buttons img{
+    width:150px;
+    margin-right:10px;
+    cursor:pointer;
+}
+
+.right{
+    width:45%;
+    text-align:center;
+}
+
+.right img{
+    width:100%;
+}
+
+/* Channels */
+
+.channels{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:80px 100px;
+}
+
+.channel-image img{
+    width:350px;
+}
+
+.channel-text{
+    width:40%;
+}
+
+.channel-text h2{
+    font-size:35px;
+    margin-bottom:20px;
+}
+
+.channel-text p{
+    color:#666;
+    line-height:1.7;
+}
+
+/* Messages */
+
+.messages{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:80px 100px;
+}
+
+.message-text{
+    width:40%;
+}
+
+.message-text h2{
+    font-size:35px;
+    margin-bottom:20px;
+}
+
+.message-text p{
+    color:#666;
+    line-height:1.7;
+}
+
+.message-image img{
+    width:350px;
+}
+
+/* Future */
+
+.future{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:80px 100px;
+}
+
+.future-image img{
+    width:450px;
+}
+
+.future-text{
+    width:40%;
+}
+
+.future-text h2{
+    font-size:35px;
+    margin-bottom:20px;
+}
+
+.future-text p{
+    color:#666;
+    line-height:1.7;
+}
